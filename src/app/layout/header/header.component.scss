@@ -1,0 +1,101 @@
+@use 'constants' as *;
+
+.header {
+  background-color: $background-color;
+  width: 100%;
+  height: $header-height;
+  // color: $stock-font-color;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  padding: 0;
+  margin: 0;
+
+  .header-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header-logo-text {
+    font-size: 24px;
+    font-weight: 600;
+    color: $font-color;
+  }
+
+
+  .menu-toggle-container {
+    .menu-toggle {
+      height: 30px;
+      width: 30px;
+      position: relative;
+      cursor: pointer;
+    
+      &__middle-line {
+        background-color: $font-color;
+        height: 2px;
+        width: 30px;
+        border-radius: 2px;
+        position: absolute;
+        left: 0;
+        top: 50%;
+        -webkit-transition: all .3s ease;
+        transition: all .3s ease;
+    
+        &::before {
+          content: "";
+          background-color: $font-color;
+          height: 2px;
+          width: 100%;
+          border-radius: 2px;
+          position: absolute;
+          bottom: 8px;
+          left: 0;
+          -webkit-transition: all .3s ease;
+          transition: all .3s ease;
+        }
+    
+        &::after {
+          content: "";
+          background-color: $font-color;
+          height: 2px;
+          width: 100%;
+          border-radius: 2px;
+          position: absolute;
+          top: 8px;
+          left: 0;
+          -webkit-transition: all .3s ease;
+          transition: all .3s ease;
+        }
+      }
+    
+      &--active {
+        .menu-toggle__middle-line {
+          -webkit-transform: rotate(180deg);
+          -ms-transform: rotate(180deg);
+          transform: rotate(180deg);
+          width: 0;
+          margin-left: 32px;
+    
+          &::before {
+            bottom: 5px;
+            left: 10px;
+            width: 16px;
+            -webkit-transform: rotate(45deg);
+            -ms-transform: rotate(45deg);
+            transform: rotate(45deg)
+          }
+    
+          &::after {
+            top: 5px;
+            left: 10px;
+            width: 16px;
+            -webkit-transform: rotate(-45deg);
+            -ms-transform: rotate(-45deg);
+            transform: rotate(-45deg)
+          }
+        }
+      }
+    }
+  }
+}
