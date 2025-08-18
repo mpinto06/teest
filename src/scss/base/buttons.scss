@@ -1,0 +1,66 @@
+@use 'constants' as *;
+
+.button-wrapper {
+    border-radius: 8px;
+    width: 120px;
+    height: 50px;
+    font-family: $font-family;
+    font-size: 16px;
+
+    &.primary:enabled {
+        background-color: $primary-color;
+        border: none;
+        color: $font-color-white;
+    }
+
+    &.primary:hover:enabled{ 
+        background-color: $secondary-color;
+    }
+
+    &.primary:active:enabled {
+        background-color: $third-color;
+    }
+
+    &.secondary:enabled {
+        background-color: transparent;
+        border: 3px solid $primary-color;
+        color: $primary-color;
+    }
+
+    &.secondary:hover:enabled{ 
+        border: 3px solid $secondary-color;
+        background-color: transparent;
+        color: $secondary-color;
+    }
+
+    &.secondary:active:enabled {
+        background-color: transparent;
+        border: 3px solid $third-color;
+        color: $third-color;
+    }
+
+    &:disabled {
+        background-color: #a6a6a6;
+        opacity: 0.3;
+        pointer-events: none;
+        cursor: none;
+    }
+
+    &.delete:enabled {
+        background-color: #e57373;
+        border: 3px solid #cc575d;
+        color: $font-color;
+    }
+
+    &.delete:hover:enabled {
+        background-color: #ea6a6a;
+        border: 3px solid #cc575d;
+        color: $font-color;
+    }
+
+    &.delete:active:enabled {
+        background-color: #e53737;
+        border: 3px solid #723033;
+        color: $font-color;
+    }
+}

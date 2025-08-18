@@ -1,0 +1,10 @@
+{
+    "items":  [
+        {   
+            "icon": "dashboard",
+            "text": "Panel de Usuario",
+            "path": "/dashboard",
+            "over": false      
+        }
+    ]
+}

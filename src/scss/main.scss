@@ -1,4 +1,6 @@
-@use './constants/constants' as *;
+@use 'constants' as *;
+@forward 'constants';
+@forward 'base';
 
 body {
   background-color: $background-color;

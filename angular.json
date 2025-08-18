@@ -27,7 +27,8 @@
             "inlineStyleLanguage": "scss",
             "stylePreprocessorOptions": {
               "includePaths": [
-                "src/scss/constants"
+                "src/scss/constants",
+                "src/scss/base"
               ]
             },
             "assets": [

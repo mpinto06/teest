@@ -1,1 +1,66 @@
+@use 'constants' as *;
+
+.menu-container {
+    position: fixed;
+    background-color: $background-color;
+    width: $menu-width-open;
+    min-height: calc(100vh - $header-height);
+    font-family: $font-family;
+    top: 0;
+    left: 0;
+    padding-top: $header-height;
+    box-shadow: $container-box-shadow;
+    overflow: hidden;
+    -webkit-transition: all 0.6s ease;
+    transition: all 0.6s ease;
+
+    &.close {
+        width: $menu-width-closed;
+    }
+
+    .item {
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        cursor: pointer;
+        height: 48px;
+        position: relative;
+
+        .image-container {
+            padding: 0 30px;
+            img {
+              width: 30px;
+              height: 30px;
+            }
+        }
+
+        .title-container {
+            padding-left: 2px;
+            text-wrap: nowrap;
+            .title {
+              color: $font-color;
+            }
+        }
+
+        &:hover {
+            background-color: $dark-background-color;
+      
+            .title-container {
+              .title {
+                color: $secondary-color;
+              }
+            }
+        }
+
+        &.active {
+            border-left: solid 4px $primary-color;
+            .title-container {
+              .title {
+                color: $primary-color;
+              }
+            }
+          }
+    }
+}
+
 

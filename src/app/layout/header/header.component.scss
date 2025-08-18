@@ -10,21 +10,50 @@
   position: fixed;
   padding: 0;
   margin: 0;
+  z-index: 2;
+  box-shadow: $container-box-shadow;
 
   .header-logo {
     display: flex;
     align-items: center;
     gap: 10px;
+    padding: 0 50px;
+    flex-shrink: 0;
+
+    .header-logo-text {
+      font-size: 24px;
+      font-weight: 600;
+      color: $font-color;
+      white-space: nowrap;
+    }
   }
 
-  .header-logo-text {
-    font-size: 24px;
-    font-weight: 600;
-    color: $font-color;
-  }
+  .header-menu {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
 
+    &.logged {
+      justify-content: flex-end;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .auth-actions {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+  }
 
   .menu-toggle-container {
+    padding: 0 30px;
     .menu-toggle {
       height: 30px;
       width: 30px;
