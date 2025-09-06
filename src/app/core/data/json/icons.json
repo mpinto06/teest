@@ -1,5 +1,6 @@
 {
-
-    "dashboard_active":"assets/dashboard_active.svg",
-    "dashboard_hover":"assets/dashboard_hover.svg"
+    "dashboard_active": "assets/dashboard_active.svg",
+    "dashboard_hover": "assets/dashboard_hover.svg",
+    "exchange_active": "assets/exchange_active.svg",
+    "exchange_hover": "assets/exchange_hover.svg"
 }

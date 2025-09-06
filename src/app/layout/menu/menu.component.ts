@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { ChangeDetectionStrategy, Component, DestroyRef, OnInit } from '@angular/core';
+import { Component, DestroyRef, OnInit } from '@angular/core';
 import { MenuService } from '../../core/services/menu.service';
 import { MenuItemInterface } from './interface/menu-item.interface';
 import { UserService } from '../../core/services/user.service';
@@ -63,6 +63,10 @@ export class MenuComponent implements OnInit {
       this.router.navigate([url]).catch();
     }
   }
-    
+   
+  aa(): void {
+    console.log('aaaa');
+    console.log(this.itemsMenu);
+  }
 
 }

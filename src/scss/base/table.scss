@@ -1,0 +1,35 @@
+@use 'constants' as *;
+
+mat-tab-body {
+    &.mat-mdc-tab-body {
+        .mat-mdc-tab-body-content {
+            overflow: hidden;
+        }
+    }
+}
+
+.mat-mdc-table {
+    background-color: transparent !important;
+
+    thead {
+        .mat-mdc-header-row {
+            .mat-mdc-header-cell {
+                border-bottom-color: $dark-background-color;
+                font-family: $font-family;
+                color: $font-color;
+                font-weight: bold;
+            }
+        }
+    }
+
+    tbody {
+        .mat-mdc-row {
+            .mat-mdc-cell {
+                border-bottom-color: $dark-background-color;
+                font-family: $font-family;
+                color: $font-color;
+            }
+        }
+    }
+
+}

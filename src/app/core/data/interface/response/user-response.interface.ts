@@ -4,3 +4,7 @@ export interface UserResponseInterface {
     username: string;
     email: string;
 }
+
+export interface UserInterface {
+    
+}

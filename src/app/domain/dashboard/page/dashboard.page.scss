@@ -1,0 +1,69 @@
+@use 'constants' as *;
+
+#summary-page {
+    min-height:  calc(120vh);
+    
+    padding: 70px;
+    top: 100vh;
+    animation: 1s fadeIn forwards;
+  
+    .title-container {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+  
+    .name-container {
+      font-size: 18px;
+      margin-bottom: 20px;
+      b {
+        color: $primary-color;
+      }
+    }
+  
+    .tab-container {
+      width: 80%; /* Adjust this value as needed, e.g., 80% */
+      table {
+        width: 100%;
+        margin-top: 20px;
+  
+        .icons {
+          display: flex;
+          justify-content: center;
+          gap: 25px;
+        }
+        
+      }
+      margin-bottom: 100px;
+    } 
+  
+  
+    .empty-container {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      margin-top: 30px;
+      
+      .empty-title {
+        font-size: 20px;
+      }
+  
+      .empty-description {
+        font-size: 16px;
+      }
+    }
+
+    .coin-container {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .red {
+        color: red;
+    }
+
+    .green {
+        color: green;
+    }
+}

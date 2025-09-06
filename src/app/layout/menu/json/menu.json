@@ -5,6 +5,12 @@
             "text": "Panel de Usuario",
             "path": "/dashboard",
             "over": false      
+        },
+        {   
+            "icon": "exchange",
+            "text": "Conversión",
+            "path": "/exchange",
+            "over": false      
         }
     ]
 }

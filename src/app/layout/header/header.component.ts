@@ -49,4 +49,11 @@ export class HeaderComponent {
     this.router.navigate([url]).catch();
   }
 
+  logout(): void {
+    sessionStorage.removeItem('user');
+    this.userService.logoutEvent();
+    this.redirectTo('/login');
+  }
+  
+
 }

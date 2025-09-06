@@ -2,7 +2,7 @@
     <div class="menu-container" [ngClass]="{'close': !openMenu}">  
         @for (item of itemsMenu; track $index; ) {
             <div class="item" [ngClass]="{'active': currentUrl(item.path), 'hover': item.over}"
-            (mouseover)="item.over = true"
+            (mouseover)="item.over = true; aa();"
             (mouseleave)="item.over = false"
             (click)="redirectUrl(item.path)">
                 <div class="image-container">

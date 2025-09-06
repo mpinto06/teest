@@ -1,12 +1,12 @@
 <div class="header">
-    @if (userLogged) {
+    <!-- @if (userLogged) {
         <div class="menu-toggle-container">
             <div class="menu-toggle" [ngClass]="{ 'menu-toggle--active': openMenu }"
             (click)="toggle()">
                 <span class="menu-toggle__middle-line"></span>
             </div>
         </div>
-    }
+    } -->
     <div class="header-logo">
         <img src="assets/logo.png" width="50" height="50" alt="logo">
         <h1 class="header-logo-text">Chin Chin Crypto</h1>
@@ -25,7 +25,7 @@
         }
         @else {
             <div class="auth-actions">
-                <button class="button-wrapper primary" (click)="redirectTo('/register')">Cerrar Sesión</button>
+                <button class="button-wrapper primary" (click)="logout()">Cerrar Sesión</button>
             </div>
         }
         
